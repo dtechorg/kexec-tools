@@ -1,0 +1,21 @@
+schema: dtechorg.echo-kythera.repo-binding/v1
+organization: dtechorg
+repository: kexec-tools
+enterprise_plane: dte-infrastructure
+repository_class: upstream_fork
+coordinator_hub: dtechorg/dtechorg-app
+gear_signature: "3-12-36-252+1"
+division_id: div2-subsystem
+glocal_scale: glocal
+ksm_phase: 9
+ksm_step: observe_life
+ksm_barrier: B9_LIFE_OBSERVATION
+ksm_serial_owner: verification-rollback-reviewer
+cog253_category_id: cat09
+cog253_sequence_ids: [seq26, seq27, seq28]
+orchestrated_pattern_count: 26
+individual_capstone_id: cog253
+individuation_digest: sha256:ce68fe0f3cce0b9060541b199ffc3b3ebff3de9a4a8acf22853b8590318f0eb7
+authority: none
+effect_ceiling: read_only
+recurrence: external_scheduler_with_fresh_b1_only
